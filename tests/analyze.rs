@@ -1,6 +1,6 @@
 use std::path::Path;
 
-use kaiken::{analyze, Finding, Options};
+use kaiken::{Finding, Options, analyze};
 
 fn run(data: &[u8]) -> kaiken::Report {
     analyze(Path::new("sample"), data, &Options::default())

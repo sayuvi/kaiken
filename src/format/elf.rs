@@ -1,4 +1,4 @@
-use goblin::elf::{header, program_header, section_header, Elf};
+use goblin::elf::{Elf, header, program_header, section_header};
 
 use super::{clamped, section_entropy};
 use crate::analysis::contains;
